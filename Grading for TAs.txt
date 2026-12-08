@@ -1,0 +1,51 @@
+Grading for TAs
+
+WORKFLOW ITEMS
+
+- Exploration and Cleaning
+	- missing values, duplicates, implausible values examined and handled in a justified manner
+	- any other data cleaning steps with accompany explanation and justification
+	- investigate distributions, outliers, and relationships between cleaned variables
+		- many students might skip exploratory analysis, should be docked for that
+		- if skewed distributions or outliers are identified, do they provide a reason for addressing/not addressing it?
+
+- did they create the train/test split with a random seed?
+
+- preprocessing
+	- we used a recipe in class, they aren't required to use a recipe but they should attempt some pre-processing
+		- especially for the price dependent variable, should be tried with/without log transform
+
+- initial model training must be done on the training data only
+
+- did they check for multicollinearity? Was their evaluation of the multicollinearity results correct? if needing to drop a variable, did they justify their choice?
+
+- was test data pre-processed identically to the training data?
+
+- evaluate predictive accuracy
+	- all candidate models should be compared
+	- predictions need to be evaluated on the original data scale
+	- did the test data evaluation indicate potential overfitting, and if so, did they work to address it?
+
+- model evaluation
+	- were appropriate interpretations of parameter estimates and confidence intervals given?
+
+- Communicate recommendations
+	- Recommendations: did they follow results --> implications --> recommendations?
+	- One requirement for full credit on the recommendations should be direct consideration of the client's desired market position (high-end vacation rental management) vs. the current economic conditions of low revenue and recent acquisition.
+
+FORMATTING
+
+- Plot formatting - titles and subtitles should be completely visible, use capitalization, etc.
+- Did they organize things neatly in tables? Are values cleanly displayed or do column names spill across multiple rows, and table columns overflow across multiple pages?
+
+BIG PICTURE
+
+- Big emphasis on WHY - did they explain the reasoning for why they made the decisions they did?
+
+- Make sure that EVERY claim is supported by results
+- These supported CLAIMS can lead to INFERRED SUGGESTIONS (which don't necessarily need to be directly supported by the data)
+
+- Look out for undefined terminology (e.g., "smearing factor") or for descriptive language that is too general and does not match what we discuss in class (e.g., "the results are unclear" vs. "the confidence interval overlaps with zero, indicating that the data does not provide evidence of an association between X and Y")
+
+
+
